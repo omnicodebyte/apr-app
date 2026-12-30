@@ -1,10 +1,10 @@
 {
-  "version_code": 10,
-  "version_name": "1.0.9",
+  "version_code": 11,
+  "version_name": "1.0.10",
   "min_version_code": 1,
   "apk_url": "/download/apr.apk",
   "size_bytes": 145157,
-  "sha256": "71b582d8729543872679df4ec31ebebdb3b719de27624231fd164c4d080e8699",
+  "sha256": "d01bb5b54e19eeab5649ada5df6e0f9340778e8fadd604662b572791225adb62",
   "notes": "APR now works on any internet connection, Wi-Fi or mobile data. Everything you send is encrypted.",
-  "built_at": "2026-12-30T14:12:43+00:00"
+  "built_at": "2026-12-30T14:20:05+00:00"
 }
