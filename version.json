@@ -1,0 +1,10 @@
+{
+  "version_code": 9,
+  "version_name": "1.0.8",
+  "min_version_code": 1,
+  "apk_url": "/download/apr.apk",
+  "size_bytes": 145157,
+  "sha256": "aae1636796e08ed9a858722ded6cadbbc05678fc9908634f407bf255d9507477",
+  "notes": "Save your password and sign in with one tap. APR now also checks that your phone is safe: if developer options are on, it asks you to turn them off.",
+  "built_at": "2026-12-30T07:40:59+00:00"
+}
